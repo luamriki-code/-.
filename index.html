@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Sielzada V2 - Clone</title>
+    <style>
+        body {
+            background-color: #000;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .painel {
+            background: rgba(20, 20, 20, 0.9);
+            border: 2px solid #8a2be2;
+            border-radius: 20px;
+            padding: 30px;
+            width: 350px;
+            box-shadow: 0 0 20px #8a2be2;
+            text-align: center;
+        }
+
+        h1 { font-size: 1.5rem; letter-spacing: 2px; margin-bottom: 30px; }
+
+        .item {
+            background: rgba(255, 255, 255, 0.05);
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-align: left;
+        }
+
+        .info h3 { margin: 0; font-size: 1rem; color: #fff; }
+        .info p { margin: 5px 0 0; font-size: 0.75rem; color: #aaa; }
+
+        /* Switch Style */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 45px;
+            height: 24px;
+        }
+
+        .switch input { opacity: 0; width: 0; height: 0; }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #444;
+            transition: .4s;
+            border-radius: 34px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px; width: 18px;
+            left: 3px; bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider { background-color: #ff00ff; }
+        input:checked + .slider:before { transform: translateX(21px); }
+
+        .botao-injetar {
+            background: linear-gradient(90deg, #ff00ff, #8a2be2);
+            border: none;
+            color: white;
+            padding: 12px;
+            width: 100%;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+<div class="painel">
+    <h1>PAINEL SIELZADA V2</h1>
+    
+    <div class="item">
+        <div class="info">
+            <h3>Aimbot free</h3>
+            <p>Melhora o alinhamento da mira.</p>
+        </div>
+        <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+    </div>
+
+    <div class="item">
+        <div class="info">
+            <h3>Anti lag</h3>
+            <p>Diminui o recuo das armas.</p>
+        </div>
+        <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+    </div>
+
+    <div class="item">
+        <div class="info">
+            <h3>Trava 60FPS</h3>
+            <p>Reduz os travamentos do jogo.</p>
+        </div>
+        <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+    </div>
+
+    <button class="botao-injetar" onclick="alert('Injetando arquivos...')">Injetando Arquivos...</button>
+    <p style="margin-top:20px; font-weight: bold; color: #8a2be2;">sielz</p>
+</div>
+
+</body>
+</html>
